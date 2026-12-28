@@ -6,7 +6,7 @@ Java Maven project demonstrating the Builder Design Pattern by constructing cust
 A Java Maven project demonstrating the **Builder Design Pattern**. It constructs `Pizza` objects step by step using method chaining without modifying the original `Pizza` class.
 
 ## Problem Statement
-An existing food ordering application contains a `Pizza` class with the following properties:
+An existing food ordering application contains a `Pizza` class with the following properties: 
 - Size
 - Crust
 - Extra cheese
